@@ -29,4 +29,4 @@ python evaluate.py
 
 ## 3. 학습된 모델 (Pre-trained Weights)
 - 학습 완료된 모델 파일(`ppo_ac_shaped_seed0.pt` ~ `seed4.pt`)은 본 리포지토리의 `releases/` 또는 아래 링크에서 확인할 수 있습니다.
-  - Model Link: `https://github.com/<YOUR_ID>/oneroom-ac-rl/releases/tag/v1.0`
+  - Model Link: `https://github.com/<wooseok6312>/oneroom-ac-rl/releases/tag/v1.0`
